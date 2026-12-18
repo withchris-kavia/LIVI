@@ -75,3 +75,5 @@ workspace-backups/
 
 # Local KAVIA state
 .kavia/
+# Kavia RLE/shell spill artifacts (auto-generated)
+temp-attachments/.rle-spill/
